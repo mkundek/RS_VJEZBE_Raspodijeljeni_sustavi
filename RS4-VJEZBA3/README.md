@@ -45,3 +45,9 @@ Klijent je 2 puta čekao između pokušaja: 0,5 s prije drugog i 1 s prije treć
 Općenito: za n pokušaja postoji najviše n − 1 čekanja.
 
 
+Zadatak5_6
+Provjera simulacijom (SIMULACIJA = True): zahtjev 2 zakasni u prvom pokušaju, zahtjev 5 svaki put vrati 503, a svi ostali pokušaji uspiju.
+
+Rezultat odgovara očekivanom: 7 dohvaćenih činjenica, 1 neuspješan zahtjev, 11 pokušaja ukupno (6 × 1 + 2 + 3 = 11).
+
+Nakon provjere postavljeno je SIMULACIJA = False i program je pokrenut sa stvarnim API-jem https://catfact.ninja/fact.
