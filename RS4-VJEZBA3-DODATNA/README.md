@@ -139,6 +139,13 @@ Na zajednički znak svaki sudionik pošalje jedan zahtjev za RO-02 (`scenarij=po
 
 ## Primjer završnog izvještaja
 
-```
+```GET /health -> 200 {'status': 'ok, živ sam i zdrav!'}
+Postavi varijable okruženja UNIPU_EMAIL i RS_LOZINKA.
+PS C:\Users\marij\AppData\Local\Programs\Microsoft VS Code> mkundek@unipu.hr
+mkundek@unipu.hr : The term 'mkundek@unipu.hr' is not recognized as the name of a cmdlet, function, script file, or operab
+le program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ mkundek@unipu.hr
++ ~~~~~~~~~~~~~~~~
 _
 ```
